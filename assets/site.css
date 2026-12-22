@@ -83,8 +83,6 @@ a:focus-visible,button:focus-visible,summary:focus-visible {outline:2px solid va
 #navOverlay {height:100dvh;max-height:100dvh;overscroll-behavior:contain;}
 #navOverlay.is-open {display:flex!important;}
 body.menu-open {overflow:hidden;}
-.demo-toast {position:fixed;bottom:20px;left:50%;transform:translate(-50%,120px);z-index:999;border:1px solid var(--gold-line);border-radius:12px;background:#1c1c1f;color:var(--text-color);max-width:min(520px,calc(100% - 30px));padding:15px 20px;box-shadow:var(--shadow-soft);text-align:center;font-size:.86rem;line-height:1.6;transition:transform .4s;}
-.demo-toast.show {transform:translate(-50%,0);}
 @media(max-width:639px) {
   .hero-bg {object-position:60% center;}
   .btn-crown,.btn-outline-crown {max-width:100%;}

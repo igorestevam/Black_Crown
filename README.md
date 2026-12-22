@@ -16,7 +16,7 @@ O HTML exportado não contém quatro arquivos CSS e o script da plataforma SITE1
 
 As fotografias ainda apontam para links externos do CDN do SITE123. Para uso de longo prazo ou comercial, verifique a licença das imagens e hospede cópias cuja utilização esteja autorizada.
 
-O número `+55 11 98765-4321` é demonstrativo. Enquanto permanecer configurado assim, o site bloqueia os links de WhatsApp e mostra um aviso para evitar contato com terceiros por engano.
+Os botões de WhatsApp abrem o número comercial da ClickFocus, com a origem indicada no fim da mensagem. Em um uso real, troque o número e a mensagem nos links do `index.html`.
 
 ## Fidelidade visual e dependências externas
 
