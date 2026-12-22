@@ -45,20 +45,4 @@
     revealed.forEach(el=>observer.observe(el));
   } else {revealed.forEach(el=>el.classList.add('is-visible'));}
   document.querySelectorAll('[data-year]').forEach(el=>{el.textContent=new Date().getFullYear();});
-  // SITE123 source includes a fictitious telephone number. To avoid accidentally
-  // contacting an unrelated person, demo links do not open WhatsApp until configured.
-  const DEMO_WHATSAPP='5511987654321';
-  const toast=document.createElement('div'); toast.className='demo-toast'; toast.setAttribute('role','status');
-  toast.textContent='Agendamento e canais de contato indisponíveis no momento.';
-  body.append(toast);
-  let hideToast;
-  document.querySelectorAll('a[href*="wa.me/"], a[href^="tel:+5511987654321"], a[href^="mailto:contato@blackcrownbarberstudio.com"]').forEach(a=>{
-    try{
-      const url=new URL(a.href);const phone=url.pathname.replace(/\D/g,'');
-      if(phone===DEMO_WHATSAPP || url.protocol==='tel:' || url.protocol==='mailto:') a.addEventListener('click',event=>{
-        event.preventDefault();toast.classList.add('show');
-        clearTimeout(hideToast);hideToast=setTimeout(()=>toast.classList.remove('show'),4500);
-      });
-    }catch{}
-  });
 })();
